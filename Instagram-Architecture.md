@@ -10,7 +10,10 @@ Instagram uses a pastiche of different technologies and strategies. The team is 
 
 We'll just tl;dr the article here, it's very well written and to the point. Definitely worth reading. Here are the essentials: 
 
-Lessons learned: 1) Keep it very simple 2) Don’t re-invent the wheel 3) Go with proven and solid technologies when you can.
+Lessons learned: 
+1) Keep it very simple 
+2) Don’t re-invent the wheel 
+3) Go with proven and solid technologies when you can.
 3 Engineers.
 Amazon shop. They use many of Amazon's services. With only 3 engineers so don’t have the time to look at self hosting.
 100+ EC2 instances total for various purposes.
