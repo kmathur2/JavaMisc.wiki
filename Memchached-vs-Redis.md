@@ -14,8 +14,7 @@ Both Memcached and Redis serve as in-memory, key-value data stores, although Red
 As of today every major feature and strength memcached offers are now a subset of redis's features and strengths. Any use case you might use memcached for redis can solve equally well. They are both lightning fast as volatile caches. While that's all that memcached is its only the tip of the redis iceberg. Memcached is a volatile in-memory key/value store. Redis can act like one (and do that job as well as memcached), but it is a data structure server.
 
 **Why Memcached?**
-Memcached could be preferable when caching relatively small and static data, such as HTML code fragments. Memcached's internal memory management, is more efficient in the simplest use cases because it consumes comparatively less memory resources for metadata.
-
+**Memcached could be preferable when caching relatively small and static data, such as HTML code fragments. Memcached's internal memory management, is more efficient in the simplest use cases because it consumes comparatively less memory resources for metadata.**
 Memcached's memory management efficiency diminishes quickly when data size is dynamic, at which point Memcached's memory can become fragmented. Also, large data sets often involve serialized data, which always requires more space to store. If you are using Memcached then data is lost with a restart and rebuilding cache is a costly process.
 
 Another scenario in which Memcached has an advantage over Redis is in scaling. Because **Memcached is multithreaded**, you can easily scale up by giving it more computational resources. **Redis, which is mostly single-threaded, can scale horizontally via clustering without loss of data**. Clustering is an effective scaling solution, but it is comparatively more complex to set up and operate. **Memcached does not support replication**.
