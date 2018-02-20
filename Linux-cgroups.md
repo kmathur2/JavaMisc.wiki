@@ -15,17 +15,28 @@ Multiple separate hierarchies of cgroups are necessary because each hierarchy is
 Available Subsystems in Red Hat Enterprise Linux
 
 **blkio** — this subsystem sets limits on input/output access to and from block devices such as physical drives (disk, solid state, or USB).
-**cpu** — this subsystem uses the scheduler to provide cgroup tasks access to the CPU.
-**cpuacct** — this subsystem generates automatic reports on CPU resources used by tasks in a cgroup.
-**cpuset** — this subsystem assigns individual CPUs (on a multicore system) and memory nodes to tasks in a cgroup.
-**devices** — this subsystem allows or denies access to devices by tasks in a cgroup.
-**freezer** — this subsystem suspends or resumes tasks in a cgroup.
-**memory** — this subsystem sets limits on memory use by tasks in a cgroup and generates automatic reports on memory resources used by those tasks.
-**net_cls** — this subsystem tags network packets with a class identifier (classid) that allows the Linux traffic controller (tc) to identify packets originating from a particular cgroup task.
-**net_prio** — this subsystem provides a way to dynamically set the priority of network traffic per network interface.
-**ns** — the namespace subsystem.
-**perf_event** — this subsystem identifies cgroup membership of tasks and can be used for performance analysis.
-Note
 
+**cpu** — this subsystem uses the scheduler to provide cgroup tasks access to the CPU.
+
+**cpuacct** — this subsystem generates automatic reports on CPU resources used by tasks in a cgroup.
+
+**cpuset** — this subsystem assigns individual CPUs (on a multicore system) and memory nodes to tasks in a cgroup.
+
+**devices** — this subsystem allows or denies access to devices by tasks in a cgroup.
+
+**freezer** — this subsystem suspends or resumes tasks in a cgroup.
+
+**memory** — this subsystem sets limits on memory use by tasks in a cgroup and generates automatic reports on memory resources used by those tasks.
+
+**net_cls** — this subsystem tags network packets with a class identifier (classid) that allows the Linux traffic controller (tc) to identify packets originating from a particular cgroup task.
+
+**net_prio** — this subsystem provides a way to dynamically set the priority of network traffic per network interface.
+
+**ns** — the namespace subsystem.
+
+**perf_event** — this subsystem identifies cgroup membership of tasks and can be used for performance analysis.
+
+
+Note
 You may come across the term resource controller or simply controller in cgroup literature such as the man pages or kernel documentation. Both of these terms are synonymous with “subsystem” and arise from the fact that a subsystem typically schedules a resource or applies a limit to the cgroups in the hierarchy it is attached to.
 The definition of a subsystem (resource controller) is quite general: it is something that acts upon a group of tasks, i.e. processes.
