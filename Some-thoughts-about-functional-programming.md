@@ -1,4 +1,5 @@
 **Characteristics of functional langugage**
+- Functional programming does not support state, so there are no side-effect results and we can write error-free codes.
 - function is first class citizen
 - immutable variables
 - lots of pattern matching, guards
@@ -12,6 +13,21 @@
 - Functional programming allows you to express computations as combinations of partial functions without ever needing to modify existing values
 - It operates only on its arguments. There are no hidden states or complex transition rules."
 - is the ability to develop sane, straightforward, efficient and beautiful concurrent software
+
+**Functional Programming – Advantages**
+**Functional programming offers the following advantages −**
+
+ - Bugs-Free Code − Functional programming does not support state, so there are no side-effect results and we can write error-free codes.
+
+ - Efficient Parallel Programming − Functional programming languages have NO Mutable state, so there are no state-change issues. One can program "Functions" to work parallel as "instructions". Such codes support easy reusability and testability.
+
+ - Efficiency − Functional programs consist of independent units that can run concurrently. As a result, such programs are more efficient.
+
+ - Supports Nested Functions − Functional programming supports Nested Functions.
+
+ - Lazy Evaluation − Functional programming supports Lazy Functional Constructs like Lazy Lists, Lazy Maps, etc.
+
+
 
 Some disadvantages
 
