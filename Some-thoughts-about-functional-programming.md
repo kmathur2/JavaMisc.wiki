@@ -16,3 +16,10 @@
 Some disadvantages
 
 - Using only immutable values and recursion can potentially lead to performance problems, including RAM use and speed
+- As a downside, functional programming requires a large memory space. As it does not have state, you need to create new objects every time to perform actions.
+
+Functional Programming is used in situations where we have to perform lots of different operations on the same set of data.
+
+Lisp is used for artificial intelligence applications like Machine learning, language processing, Modeling of speech and vision, etc.
+
+Embedded Lisp interpreters add programmability to some systems like Emacs.
